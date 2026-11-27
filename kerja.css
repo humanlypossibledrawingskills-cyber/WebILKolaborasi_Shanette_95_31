@@ -1,0 +1,33 @@
+.side1 img, .side50 img, .mampu img{
+    width: 300px;
+    margin: 20px auto;
+    display: block;
+    border: 3px rgb(255, 125, 89) solid;
+    transition: 0.2s ease-in-out;
+}
+.side1 img:hover, .side50 img:hover, .mampu img:hover, .yah img:hover{
+    border: 4px rgb(254, 255, 247) solid;
+    transform: scale(1.02);
+    transition: 0.2s ease-in-out;
+}
+table, tr, td, th {border: 2px solid rgb(79, 12, 113);}
+table{
+    width:80%;
+    text-align: center;
+    border-collapse: collapse;
+    margin: 0 auto;
+    display: block;
+}
+
+th,td{
+    padding: 15px
+}
+th{ height: 70px;
+background-color:rgb(132, 39, 179);
+color: #fff8e8;}
+th:hover{
+    background:linear-gradient(to bottom, #31084d, rgb(127, 21, 197));
+}
+tr:nth-child(even){background-color: rgb(255, 179, 125);}
+tr:nth-child(odd){background-color: rgb(255, 161, 61);}
+tr:hover {background-color: rgb(247, 252, 255);}
