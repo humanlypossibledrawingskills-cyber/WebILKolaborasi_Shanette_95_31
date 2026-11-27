@@ -1,0 +1,332 @@
+*{
+    box-sizing: border-box;
+}
+.ok {
+  animation: ninja 0.8s ease forwards;
+}
+@keyframes ninja {
+  from {
+    opacity: 0.5;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+body{
+    margin: 0;
+    background-image: url(image.png);
+    background-attachment: fixed;
+}
+
+.header{
+    background:linear-gradient(to bottom, #3b0a60, #9f2568, rgb(243, 108, 46));
+    text-align: center;
+    overflow: hidden;}
+/* lalalalstyle utk topnavlaa;a;a;;alalalala */
+.topnav{
+    background:linear-gradient(to bottom, #3b0a60, #9f2568);
+    text-align: center;
+    border-radius: 0px 0px 12px 12px;
+    display: flex;
+    justify-content: center;
+    border: 3px rgb(255, 132, 0) solid;
+    transition: 0.2s;
+}
+.topnav img{
+    border-radius: 12px;
+    border: 3px rgb(255, 132, 0) solid;
+        transition: transform 0.2s ease;
+}
+
+.topnav a{
+    display: block;
+    color: rgb(255, 244, 244);
+    text-align: center;
+    padding: 10px 10px;
+}
+.topnav a:hover{
+    background:linear-gradient(to bottom, #ea340b, rgb(243, 108, 46));
+    transition: 0.2s ease;
+    color: rgb(53, 17, 56);
+}
+.topnav img:hover{
+    transform: scale(1.075);
+    transition: transform 0.2s ease;
+}
+/* ISI ooooo isi i looooove isi (columns and stuffjegnlhlaee)*/
+.column{
+    float: left;
+    padding: 10px;
+}
+.column.side {
+width: 25%;
+}
+.side50{
+    width: 50%;
+}
+.side2{
+    width: 67%;
+}
+.side1{
+    width: 33%;
+}
+/*isi mid ok? */
+.column.middle {
+width: 50%;
+}
+.sdgs1 p{
+    margin: 20px auto;
+    background:linear-gradient(to bottom, #fff8e8, rgb(255, 217, 164));
+    color: rgb(67, 26, 75);
+    padding: 10px;
+    border-radius: 12px 12px 12px 12px;
+    justify-content: center;
+    align-items: center;
+    text-indent: 50px;
+    border: 3px rgb(255, 125, 89) solid;
+    gap:20px;
+    text-align: justify;
+    text-justify: inter-word;
+    box-shadow: 0 10px 20px rgb(64, 11, 80);
+    }
+
+ul, .sdgs2 ol{
+    margin: 20px auto;
+    background:linear-gradient(to bottom, #fff8e8, rgb(216, 184, 140));
+    color: rgb(67, 26, 75);
+    padding: 30px;
+    border-radius: 12px 12px 12px 12px;
+    justify-content: center;
+    align-items: center;
+    border: 3px rgb(255, 125, 89) solid;
+    gap:20px;
+    text-align: justify;
+    text-justify: inter-word}
+.sdgs2 img{
+    margin: auto;
+    display: block;
+    transition: 0.2s;
+}
+.sdgs2 img:hover{
+    border: #33083a;
+    border-radius: 12px;
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+h2{
+    text-align: center;
+    text-shadow: 2px 3px 10px rgb(255, 94, 0);
+    color:rgb(230, 240, 214);
+    background:linear-gradient(to bottom, #b50906, rgb(255, 115, 0));
+    border: 3px  #ffb217 solid;
+    font-size: 30px;
+    transition: transform 0.2s ease, border-radius 0.2s ease, box-shadow 0.3s ease;
+    font-family: hm;
+    box-shadow: 0 10px 20px rgb(64, 11, 80);
+}
+h2:hover {
+    border-radius: 12px 12px 12px 12px;
+    transform: scale(1.05);
+    transition: transform 0.3s ease, border-radius 0.1s ease, box-shadow 0.3s ease;}
+h3{
+    background: linear-gradient(to bottom, #2f0851, #000000);
+    color: rgb(253, 255, 199);
+    text-align: center;
+    border-radius: 12px 0px 12px 0px;
+    box-shadow: 0 0px 20px rgb(250, 133, 0);
+     transition: transform 0.3s ease, border-radius 0.1s ease, box-shadow 0.3s ease;
+}
+h4{
+    background-color: #fff8e8;
+    text-align: center;
+    border-radius: 12px;
+    font-family: no;
+    font-size: 20px;
+}
+h3:hover{border-radius: 12px 12px 12px 12px;
+    transform: scale(1.05);
+    transition: transform 0.3s ease, border-radius 0.1s ease, box-shadow 0.3s ease;}
+
+/* Clear floats after the columns */
+.row::after {
+content: "";
+display: table;
+clear: both;
+}
+/* Style the footer */
+.footer {
+text-align: center;
+object-fit: contain;
+}
+/* foto2 sdgs yaaaa okkk*/
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+.sdgs-pic {
+    position: relative;
+    background:linear-gradient(to bottom, #ea340b, rgb(243, 108, 46));
+    border: 2px solid #ffb217;
+    border-radius: 14px;
+    padding: 5px;
+    text-align: justify;
+    transition: 0.25s;
+    cursor: pointer;
+    text-align: center;
+    justify-content: center;
+}
+
+.sdgs-pic p {
+    font-size: 14px;
+    font-family: hm;
+    color: #33083a;
+    margin: 6px 0 0;
+    text-align: justify;
+    display: none;
+
+}
+.sdgs-pic img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+/* the hovers oolalalalalalalalal */
+.sdgs-pic:hover img{
+    display: none;
+}
+.sdgs-pic:hover p{
+    display: block;
+}
+.sdgs-pic:hover {
+    transform: scale(1.06);
+    background: #ffffff;
+    transition: 0.25s;
+}
+.wheel img{
+    margin-left: auto;
+    margin-right: auto;
+    width: 500px;
+    display:block;
+    animation: wheel 10s infinite linear;
+        filter:drop-shadow(2px 0px 0px #fff)
+        drop-shadow(-2px 0px 0px #fff)
+        drop-shadow(0px 2px 0px #fff)
+        drop-shadow(0px -2px 0px #fff)
+        drop-shadow(2px 2px 0px #fff)
+        drop-shadow(-2px 2px 0px #fff)
+        drop-shadow(2px -2px 0px #fff)
+        drop-shadow(-2px -2px 0px #fff);
+        transition: 0.2s;}
+.wheel:hover{
+    transform: scale(1.05);
+    transition: 0.2s;
+    cursor: grab;
+}
+@keyframes wheel {
+  from {transform: rotate(0deg);}
+  to {transform: rotate(360deg);}}
+
+/* sideeee uwu */
+.galeri p {
+    margin: 20px auto;
+    background:linear-gradient(to bottom, #9016b9, rgb(126, 16, 73));
+    color: antiquewhite;
+    padding: 30px;
+    border-radius: 12px 12px 12px 12px;
+    justify-content: center;
+    align-items: center;
+    text-indent: 50px;
+    border: 3px rgb(255, 125, 89) solid;
+    gap:20px;
+    text-align: justify;
+    text-justify: inter-word}
+
+/* THE dropdown. DROPDOOOOOOOWWWWNNNNNN!!!!!!! */
+li.dropdown{
+    display: inline-block;
+}
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background:linear-gradient(to bottom, #3b0a60, #9f2568, rgb(243, 108, 46));
+    min-width: 150px;
+    box-shadow: 0px 8px 16px 0px rgb(255, 102, 0);
+    border-radius: 0px 0px 12px 12px;
+    z-index: 1;
+    padding: 10px;
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+.galeri{
+    margin: 20px auto;
+    background:linear-gradient(to bottom, #fff8e8, rgb(216, 184, 140));
+    padding: 10px;
+    border-radius: 12px 12px 12px 12px;
+    justify-content: center;
+    align-items: center;
+    border: 3px rgb(255, 125, 89) solid;
+    gap:20px;
+}
+.galeri img{
+    width: 270px;
+    border-radius: 12px;
+    transition: 0.2s;
+    margin: 10px auto;
+}
+.galeri img:hover{
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+.wo{
+    margin: 20px auto;
+    background:linear-gradient(to bottom, #fff8e8, rgb(216, 184, 140));
+    color: rgb(67, 26, 75);
+    padding: 10px;
+    border-radius: 12px 12px 12px 12px;
+    justify-content: center;
+    align-items: center;
+    text-indent: 50px;
+    border: 3px rgb(255, 125, 89) solid;
+    gap:20px;
+    text-align: justify;
+    text-justify: inter-word;
+    box-shadow: 0 10px 20px rgb(64, 11, 80);
+    width: 80%;
+}
+.won{
+    margin: 20px auto;
+    background:linear-gradient(to bottom, #fff8e8, rgb(216, 184, 140));
+    color: rgb(67, 26, 75);
+    padding: 10px;
+    border-radius: 12px 12px 12px 12px;
+    justify-content: center;
+    align-items: center;
+    border: 3px rgb(255, 125, 89) solid;
+    gap:20px;
+    text-align: justify;
+    text-justify: inter-word;
+    box-shadow: 0 10px 20px rgb(64, 11, 80);
+    width: 80%;
+}
+.yah img{
+    width: 500px;
+    margin: 20px auto;
+    display: block;
+    border: 3px rgb(255, 125, 89) solid;
+    transition: 0.2s ease-in-out;
+}
+
+
+@font-face{
+    font-family: "hm";
+    src: url("Wash\ Your\ Hand.otf")}
+@font-face{
+    font-family: "no";
+    src: url(American\ Captain.ttf)}

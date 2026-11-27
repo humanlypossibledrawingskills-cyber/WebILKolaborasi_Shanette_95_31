@@ -1,0 +1,82 @@
+.gridthing {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 300px;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 10px;
+  scroll-snap-type: x mandatory;
+  width: 1200px; 
+      margin: 0 auto;
+background:linear-gradient(to bottom, #b50906, rgb(255, 115, 0));
+
+}
+
+.gridthing img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  scroll-snap-align: start;
+  transition: 0.2s ease;
+}
+.gridthing img:hover {
+    transform: scale(1.05);
+    transition: 0.2s ease;
+}
+
+.gridthing::-webkit-scrollbar {
+    height: 8px;
+}
+
+.gridthing::-webkit-scrollbar-thumb {
+    background: orange;
+    border-radius: 10px;
+}
+
+.gridthing::-webkit-scrollbar-track {
+    background: #390c61;
+    border-radius: 10px;
+}
+
+.side1 img{
+    margin: 0 auto;
+    display: block;
+    transition: 0.2s ease;
+        filter:drop-shadow(2px 0px 0px #42005c)
+        drop-shadow(-2px 0px 0px #42005c)
+        drop-shadow(0px 2px 0px #42005c)
+        drop-shadow(0px -2px 0px #42005c)
+        drop-shadow(2px 2px 0px #42005c)
+}
+.side1 img:hover{
+    transform: rotate(-5deg);
+    transition: 0.2s ease;
+    filter:drop-shadow(2px 0px 0px #ff9d00)
+        drop-shadow(-2px 0px 0px #ff9d00)
+        drop-shadow(0px 2px 0px #ff9d00)
+        drop-shadow(0px -2px 0px #ff9d00)
+        drop-shadow(2px 2px 0px #ff9d00)
+        drop-shadow(-2px 2px 0px #ff9d00)
+        drop-shadow(2px -2px 0px #ff9d00)
+        drop-shadow(-2px -2px 0px #ff9d00);
+}
+
+p{
+    margin: 20px auto;
+    background:linear-gradient(to bottom, #fff8e8, rgb(216, 184, 140));
+    color: rgb(67, 26, 75);
+    padding: 10px;
+    border-radius: 12px 12px 12px 12px;
+    justify-content: center;
+    align-items: center;
+    text-indent: 50px;
+    border: 3px rgb(255, 125, 89) solid;
+    gap:20px;
+    text-align: justify;
+    text-justify: inter-word;
+box-shadow: 0 5px 10px rgb(80, 11, 11);
+width: 80%;}
+.row{
+    background: linear-gradient(to bottom, #b50906, rgb(255, 115, 0));
+    box-shadow: 0 10px 20px rgb(64, 11, 80);
+}

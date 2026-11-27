@@ -1,0 +1,16 @@
+
+p{
+    margin: 20px auto;
+    background:linear-gradient(to bottom, #fff8e8, rgb(216, 184, 140));
+    color: rgb(67, 26, 75);
+    padding: 10px;
+    border-radius: 12px 12px 12px 12px;
+    justify-content: center;
+    align-items: center;
+    text-indent: 50px;
+    border: 3px rgb(255, 125, 89) solid;
+    gap:20px;
+    text-align: justify;
+    text-justify: inter-word;
+    box-shadow: 0 10px 20px rgb(64, 11, 80);
+    }
